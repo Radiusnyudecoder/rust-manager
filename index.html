@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en" class="layout-editorial">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rust Manager: A Calm Desktop Server Config Workspace</title>
+  <meta name="description" content="A calm rust manager for your desktop: edit server configs with context, build launch parameters, organize plugins, schedule wipes and keep snapshots.">
+  <meta name="keywords" content="rust manager, rust server config editor, rust launch parameters builder, rust server wipe scheduler, rust plugin list organizer, rust server settings desktop app, rust server config profiles">
+  <meta name="author" content="Oxide Desk">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0a0f0d">
+  <link rel="canonical" href="https://radiusnyudecoder.github.io/rust-manager/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Oxide Desk">
+  <meta property="og:title" content="Rust Manager: A Calm Desktop Server Config Workspace">
+  <meta property="og:description" content="A calm rust manager for your desktop: edit server configs with context, build launch parameters, organize plugins, schedule wipes and keep snapshots.">
+  <meta property="og:url" content="https://radiusnyudecoder.github.io/rust-manager/">
+  <meta property="og:image" content="https://radiusnyudecoder.github.io/rust-manager/assets/hero.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rust Manager: A Calm Desktop Server Config Workspace">
+  <meta name="twitter:description" content="A calm rust manager for your desktop: edit server configs with context, build launch parameters, organize plugins, schedule wipes and keep snapshots.">
+  <meta name="twitter:image" content="https://radiusnyudecoder.github.io/rust-manager/assets/hero.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage%2BGrotesque:wght@500;600;700;800&amp;family=Manrope:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Oxide Desk", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "1.0.0", "description": "A calm rust manager for your desktop: edit server configs with context, build launch parameters, organize plugins, schedule wipes and keep snapshots.", "url": "https://radiusnyudecoder.github.io/rust-manager/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["Config editor with context", "Launch parameter builder", "Plugin list organizer", "Wipe scheduler", "Config snapshots", "Profiles for separate worlds"]}</script>
+</head>
+<body class="layout-editorial">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#"><span class="brand-mark">OD</span>Oxide Desk</a>
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#features">Options</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">Help</a>
+        <a href="#safety">Fair use</a>
+      </nav>
+      <a class="btn primary" href="#download">Get build</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span>Toolkit for Windows · local only</p>
+        <h1>Tune your own Rust server settings in one calm workspace</h1>
+        <p class="tagline">Edit configs, build launch parameters, organize plugins and schedule wipes — all offline.</p>
+        <p class="lede">Oxide Desk is a rust manager built for people who would rather read their settings than guess at them. Every panel shows what a value does before you change it, so configs, launch parameters, plugins and wipe plans stay coherent across each world you run.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#download">Download now</a>
+          <a class="btn ghost" href="#features">Explore features</a>
+        </div>
+        <ul class="chips"><li>Works offline</li>
+<li>Context for every setting</li>
+<li>Snapshot before you commit</li>
+<li>Profiles per world</li></ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="assets/hero.svg" width="1200" height="630" alt="Oxide Desk – interface and feature overview">
+        <figcaption><span>A calm desktop workspace for your Rust server settings</span><span>Version 1.0.0</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="wrap download" id="download" aria-labelledby="download-title">
+      <div class="dl-copy">
+        <p class="eyebrow"><span class="dot"></span>Latest release</p>
+        <h2 id="download-title">Oxide Desk build channel</h2>
+        <p>Grab the current build from the releases page and keep it in the folder where your tools live. First launch opens an empty profile, so you can point it at your settings and start reading. It serves the 1.0.0 build directly from this page.</p>
+        <dl class="facts">
+          <div><dt>Revision</dt><dd>1.0.0</dd></div>
+          <div><dt>System</dt><dd>x64 Windows builds</dd></div>
+          <div><dt>Mode</dt><dd>Single-player only</dd></div>
+          <div><dt>Branch</dt><dd>Current</dd></div>
+        </dl>
+        <p class="fine">Run as administrator the first time to seed the settings directory. Later launches work unprivileged. Avoid read-only folders like Program Files. Windows 10 or 11 on a 64-bit desktop.</p>
+      </div>
+      <div class="dl-card">
+        <div class="pw-row">
+          <span class="pw-label">Password to open</span>
+          <code id="pw">github</code>
+          <button class="copy" id="copyPw" type="button" aria-label="Copy the access code">Duplicate</button>
+        </div>
+        <div class="progress" id="dlProg" hidden>
+          <div class="bar"><i id="dlFill"></i></div>
+          <span id="dlPct" aria-live="polite">0%</span>
+        </div>
+        <button class="dl-btn" id="dlBtn" type="button">
+          <span class="dl-label">Download now</span>
+          <span class="size">v1.0.0</span>
+        </button>
+        <p class="dl-note">Single archive, no installer bundle. Browsers sometimes hide the keep button behind a warning.</p>
+      </div>
+    </section>
+
+    <section class="wrap section" id="features" aria-labelledby="features-title">
+      <div class="section-head">
+        <h2 id="features-title">Six things this tool actually does</h2>
+        <p>Each item below works without a server and saves straight to your machine.</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature reveal" data-feature="01">
+          <span class="num">01</span>
+          <h3>Config editor with context</h3>
+          <p>Open any setting and see a plain-language note about what it changes, its default, and the range that behaves well, so edits are deliberate instead of experimental.</p>
+        </article>
+        <article class="feature reveal" data-feature="02">
+          <span class="num">02</span>
+          <h3>Launch parameter builder</h3>
+          <p>Compose startup arguments from a searchable list, see the resulting command line as you go, and save combinations you reuse for different worlds.</p>
+        </article>
+        <article class="feature reveal" data-feature="03">
+          <span class="num">03</span>
+          <h3>Plugin list organizer</h3>
+          <p>Group entries, drag them into load order, add short notes about why each one is there, and spot duplicates before they cause confusing behaviour on start.</p>
+        </article>
+        <article class="feature reveal" data-feature="04">
+          <span class="num">04</span>
+          <h3>Wipe scheduler</h3>
+          <p>Plan recurring map and blueprint wipes on a calendar, preview the next dates, and keep a short description of each cycle alongside the settings that go with it.</p>
+        </article>
+        <article class="feature reveal" data-feature="05">
+          <span class="num">05</span>
+          <h3>Config snapshots</h3>
+          <p>Capture the current state of every file you manage, compare two snapshots side by side, and roll back a change that turned out worse than expected.</p>
+        </article>
+        <article class="feature reveal" data-feature="06">
+          <span class="num">06</span>
+          <h3>Profiles for separate worlds</h3>
+          <p>Keep unrelated setups apart: each profile holds its own configs, parameters, plugin list and wipe plan, and switching between them takes a single click.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="how" aria-labelledby="how-title">
+      <div class="section-head">
+        <h2 id="how-title">First launch, step by step</h2>
+        <p>No command line and no admin dance beyond the first start.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <span class="n">01</span>
+          <h3>Create a profile</h3>
+          <p>Start a profile for one world, point the workspace at the settings you already keep, and let it index what is there before you touch anything.</p>
+        </div>
+        <div class="step reveal">
+          <span class="n">02</span>
+          <h3>Edit with notes beside you</h3>
+          <p>Work through each value with its explanation open, adjust parameters and plugin order in the same pass, then capture a snapshot so the previous state is one click away.</p>
+        </div>
+        <div class="step reveal">
+          <span class="n">03</span>
+          <h3>Schedule and review</h3>
+          <p>Set wipe dates on the calendar, read back the plan for the coming month, and export a short summary you can keep next to your own notes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="faq" aria-labelledby="faq-title">
+      <div class="section-head">
+        <h2 id="faq-title">Straight answers</h2>
+        <p>Answers to what people normally ask before the first run.</p>
+      </div>
+      <div class="faq-grid">
+        <details class="reveal">
+          <summary>Is Oxide Desk a rust manager for offline use?</summary>
+          <p>Yes. It is a desktop workspace for reading, editing and organising local server settings. It does not connect to live sessions, and it is intended for offline, single-player planning.</p>
+        </details>
+        <details class="reveal">
+          <summary>Does it change my settings automatically?</summary>
+          <p>No. You make each edit yourself and the editor shows the effect in plain language first. Snapshots let you return to an earlier state if a change reads worse than you expected.</p>
+        </details>
+        <details class="reveal">
+          <summary>Can I keep several worlds separate?</summary>
+          <p>Yes. Profiles hold their own configuration, launch parameters, plugin order and wipe plan. Switching profiles swaps the whole set, so two unrelated worlds never share half-edited values.</p>
+        </details>
+        <details class="reveal">
+          <summary>How does the wipe scheduler work?</summary>
+          <p>You place recurring dates on a calendar and describe each cycle in a line or two. The workspace previews the next dates and keeps the plan beside the settings that belong to it.</p>
+        </details>
+        <details class="reveal">
+          <summary>Do I need to be online to use it?</summary>
+          <p>No. Everything happens on your own machine with the files you already keep. There is no account, no sync and no remote service involved in editing, snapshotting or scheduling.</p>
+        </details>
+        <details class="reveal">
+          <summary>Which settings can I edit?</summary>
+          <p>The editor covers the configuration values the server exposes, along with launch parameters and your plugin order. Anything it does not recognise is listed plainly rather than guessed at.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="wrap section" id="safety" aria-labelledby="safety-title">
+      <div class="safety">
+        <div>
+          <p class="eyebrow"><span class="dot"></span>Local only</p>
+          <h2 id="safety-title">Read this before you change anything</h2>
+          <p class="note">It expects a local, single-player session and nothing else.</p>
+        </div>
+        <ul>
+          <li>Designed for offline, single-player use: the workspace reads and writes local settings and never joins a live session.</li>
+          <li>No connection to other players, no background services, and nothing that alters a game client or its files.</li>
+          <li>You stay responsible for your own server rules, hosting terms and the way your settings affect the people who play there.</li>
+          <li>Every change is made by you; the workspace previews and explains, it does not apply decisions on your behalf.</li>
+          <li>Keep backups of your own configuration; snapshots are a convenience, not a substitute for your own copies.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand"><span class="brand-mark">OD</span>Oxide Desk</div>
+          <p style="margin-top:10px;max-width:44ch">A calm desktop workspace for your Rust server settings. A standalone utility, not tied to any publisher.</p>
+        </div>
+        <div class="foot-meta">
+          Version 1.0.0 · 2026<br>
+          MIT · local storage only
+        </div>
+      </div>
+      <p class="keywords">Search terms: rust manager, rust server config editor, rust launch parameters builder, rust server wipe scheduler, rust plugin list organizer, rust server settings desktop app, rust server config profiles, rust-server, server-config, config-editor, launch-parameters, plugin-order, wipe-scheduler, config-snapshots, profiles</p>
+      <p style="margin-top:14px;font-size:.74rem">This is an independent utility. It has no connection to, or approval from, any game studio; all game titles remain property of their owners.</p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
